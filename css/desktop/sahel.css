@@ -1,0 +1,21 @@
+.sahel{
+    display: flex;
+    flex-flow: row wrap;
+   justify-content: center;
+   align-items: center;
+    gap: 20px; 
+    img{
+        border-radius: 5px;
+    }
+   
+    
+ 
+ 
+  
+}
+.pish{
+    font-size: 18px;
+    font-weight: bolder;
+    font-family: iran-sans;
+    padding-right: 200px;
+}

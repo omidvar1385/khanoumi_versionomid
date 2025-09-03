@@ -1,0 +1,47 @@
+.swiper {
+  width: 90%;
+  height: 60vh;
+  margin-top: 30px;
+  margin-left: 75px;
+  margin-bottom: 30px;
+  border-radius: 6px !important;
+  overflow: hidden !important;
+ 
+
+}
+.swiper-wrapper {
+  height: 100% !important;
+}
+
+.swiper-slide {
+  text-align: center !important;
+  font-size: 18px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  
+ 
+  
+
+}
+
+.swiper-slide img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% ;
+  object-fit: inherit !important;
+
+
+}
+
+    .swiper-button-next{
+        background: #727272af;
+        width: 50px;
+        height: 50px;
+        
+    }
+    .swiper-button-prev{
+        background: #727272af;
+        width: 50px;
+        height: 50px;
+    }

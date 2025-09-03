@@ -1,0 +1,124 @@
+.contact{
+    width: 100%;
+    height: 500px;
+    padding-right: 70px;
+    padding-top: 10px;
+    background-color: black;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    .lams p,
+.lams2 p {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+  color: white;
+  font-family: iran-sans;
+  transition: color 0.3s ease;
+}
+
+.lams p::after,
+.lams2 p::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  right: 0;
+  bottom: -2px;
+  background-color: crimson;
+  transition: width 0.3s ease;
+}
+
+.lams p:hover,
+.lams2 p:hover {
+  color: crimson;
+   
+}
+
+.lams p:hover::after,
+.lams2 p:hover::after {
+  width: 100%;
+}
+
+    .one {
+        margin-top: -55px;
+      }
+     
+    }
+   
+
+    .sher{
+        font-weight: bolder;
+        color: white;
+    }
+    .two {
+        padding-right: 223px;
+    }
+   
+      
+     
+    p{
+        display: flex;
+       
+        font-family: iran-sans;
+       
+       
+        
+    }
+  
+       
+    
+    .samaneh{
+       
+        padding-right: 300px;
+        h5{
+            color: gray;
+            font-family: iran-sans;
+        }
+       
+        
+    }
+    .type{
+      
+      font-size: 12px;
+      align-items: center;
+     
+      p{
+        color: gray;
+       
+      
+      }
+      
+      
+    }
+    .ertebat{
+      padding-bottom: 200px;
+      margin-right: 100px;
+      align-items: center;
+      .hal{
+        padding-right: 105px;
+      }
+      
+      svg{
+       
+       padding-top: -100px;
+   
+      }
+      .matn{ 
+        
+   
+         h3{
+        color: white;
+        
+        font-family: iran-sans;
+        font-size: 15px;
+     }}
+ 
+   
+    }
+    .pasokh{
+        padding-right: 65px;
+      position: fixed;
+      z-index: 3;
+    }
+

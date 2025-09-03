@@ -1,0 +1,16 @@
+@import url("./reset.css");
+@import url(./desktop/header.css);
+@import url(./desktop/header/.menu.css) only screen and (min-width:992px);
+@import url(./desktop/slider.css);
+@import url(./desktop/wonder.css);
+@import url(./desktop/porfrosh.css);
+@import url(./desktop/vitamins.css);
+@import url(./desktop/tabligh.css);
+@import url(./desktop/jadid.css);
+@import url(./desktop/sahel.css);
+@import url(./desktop/pishnahad.css);
+@import url(./desktop/contact.css);
+@import url(./desktop/pasokh.css);
+
+
+

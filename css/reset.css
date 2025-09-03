@@ -1,0 +1,24 @@
+@font-face {
+   font-family: iran-sans;
+   src: url(../font/iran-sans-x-v.woff2);
+   src: url(../font/IRANSansWeb\(FaNum\)_Light.woff);
+}
+ 
+ 
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    direction: rtl;
+    
+    
+    
+}
+ .wrapper{
+    width: 100%;
+    
+    direction: rtl;
+    font-family: iran-sans;
+    overflow: hidden;
+   
+ }
